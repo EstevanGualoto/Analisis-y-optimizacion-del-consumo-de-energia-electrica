@@ -2,4 +2,7 @@
 # Integrantes:
 Frank Jhofred Quinatoa Zapata  
 Estevan Fernando Gualoto Quintuña  
-Danny Eduardo Anasi Nacimba  
+ 
+
+
+prueba
